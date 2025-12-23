@@ -1,0 +1,38 @@
+% Лабораторная работа №5, вариант 4
+% Изолинии поля четырёх одинаковых зарядов
+
+clear;
+clc;
+
+% Заряды: центр + вершины правильного треугольника
+charges = [
+    0, 0;
+    0, 1;
+   -sqrt(3)/2, -0.5;
+    sqrt(3)/2, -0.5
+];
+
+% Сетка
+x = linspace(-3, 3, 161);
+y = linspace(-3, 3, 161);
+
+eps = 0.05; % защита от сингулярности
+
+fid = fopen("lab5.dat", "w");
+
+for i = 1:length(x)
+    for j = 1:length(y)
+        phi = 0;
+        for k = 1:size(charges,1)
+            r = sqrt((x(i)-charges(k,1))^2 + (y(j)-charges(k,2))^2);
+            if r < eps
+                r = eps;
+            end
+            phi += 1/r;
+        end
+        fprintf(fid, "%.6f %.6f %.6f\n", x(i), y(j), phi);
+    end
+end
+
+fclose(fid);
+disp("Файл lab5.dat успешно создан");

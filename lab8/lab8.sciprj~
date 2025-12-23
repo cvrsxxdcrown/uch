@@ -1,0 +1,124 @@
+SciDAVis 2.2.8 project file
+<scripting-lang>	muParser
+<windows>	2
+<table>
+2969
+<table creation_time="2025-23-12 02:17:35:402" caption_spec="%n%C{ - }%c" name="Таблица1" columns="2" rows="30"><comment><![CDATA[]]></comment><column creation_time="2025-23-12 02:17:35:402" caption_spec="%n%C{ - }%c" name="1" type="TypeDouble" mode="Numeric" plot_designation="X"><comment><![CDATA[]]></comment><input_filter><simple_filter creation_time="2025-23-12 02:17:35:402" caption_spec="%n%C{ - }%c" name="InputFilter" filter_name="String2DoubleFilter"><comment><![CDATA[]]></comment></simple_filter></input_filter><output_filter><simple_filter creation_time="2025-23-12 02:17:35:402" caption_spec="%n%C{ - }%c" name="OutputFilter" format="f" digits="14" filter_name="Double2StringFilter"><comment><![CDATA[]]></comment></simple_filter></output_filter><row type="TypeDouble" index="0" invalid="no">0.0000000000000000e+00</row><row type="TypeDouble" index="1" invalid="no">1.0000000000000000e+00</row><row type="TypeDouble" index="2" invalid="no">2.0000000000000000e+00</row><row type="TypeDouble" index="3" invalid="no">3.0000000000000000e+00</row><row type="TypeDouble" index="4" invalid="no">4.0000000000000000e+00</row><row type="TypeDouble" index="5" invalid="no">5.0000000000000000e+00</row><row type="TypeDouble" index="6" invalid="no">6.0000000000000000e+00</row><row type="TypeDouble" index="7" invalid="no">7.0000000000000000e+00</row><row type="TypeDouble" index="8" invalid="no">8.0000000000000000e+00</row><row type="TypeDouble" index="9" invalid="no">9.0000000000000000e+00</row></column><column creation_time="2025-23-12 02:17:35:402" caption_spec="%n%C{ - }%c" name="2" type="TypeDouble" mode="Numeric" plot_designation="Y"><comment><![CDATA[]]></comment><input_filter><simple_filter creation_time="2025-23-12 02:17:35:402" caption_spec="%n%C{ - }%c" name="InputFilter" filter_name="String2DoubleFilter"><comment><![CDATA[]]></comment></simple_filter></input_filter><output_filter><simple_filter creation_time="2025-23-12 02:17:35:402" caption_spec="%n%C{ - }%c" name="OutputFilter" format="f" digits="14" filter_name="Double2StringFilter"><comment><![CDATA[]]></comment></simple_filter></output_filter><row type="TypeDouble" index="0" invalid="no">1.0500000000000000e+00</row><row type="TypeDouble" index="1" invalid="no">2.1200000000000001e+00</row><row type="TypeDouble" index="2" invalid="no">3.9800000000000000e+00</row><row type="TypeDouble" index="3" invalid="no">6.0999999999999996e+00</row><row type="TypeDouble" index="4" invalid="no">8.0500000000000007e+00</row><row type="TypeDouble" index="5" invalid="no">1.0199999999999999e+01</row><row type="TypeDouble" index="6" invalid="no">1.1949999999999999e+01</row><row type="TypeDouble" index="7" invalid="no">1.4100000000000000e+01</row><row type="TypeDouble" index="8" invalid="no">1.6050000000000001e+01</row><row type="TypeDouble" index="9" invalid="no">1.8199999999999999e+01</row></column><column_width column="0">120</column_width><column_width column="1">120</column_width></table>
+geometry	0	0	567	374	
+
+</table>
+<multiLayer>
+График1	1	1	вторник, 23 декабря 2025 г. 02:20:58 RTZ 2 (зима)
+geometry	maximized	active
+WindowLabel		2
+Margins	5	5	5	5
+Spacing	5	5
+LayerCanvasSize	439	273
+Alignement	0	0
+<graph>
+ggeometry	5	6	546	393
+PlotTitle	Заголовок	#ff000000	4228
+<Antialiasing>1</Antialiasing>
+Background	#ffffffff	255
+Margin	0
+Border	0	#ff000000
+grid	0	0	0	0	#ff0000ff	0	0	#ffa0a0a4	2	0	#ff0000ff	0	0	#ffa0a0a4	2	0	0	0	2	0
+EnabledAxes	1	0	1	0	
+AxesTitles	Заголовок оси X	Заголовок оси Y			
+AxesTitleColors	#ff000000	#ff000000	#ff000000	#ff000000	
+AxesTitleAlignment	5124	4	5124	4
+TitleFont	MS Shell Dlg 2	12	75	0	0	0
+ScaleFont0	MS Shell Dlg 2	9	75	0	0	0
+ScaleFont1	MS Shell Dlg 2	9	75	0	0	0
+ScaleFont2	MS Shell Dlg 2	9	75	0	0	0
+ScaleFont3	MS Shell Dlg 2	9	75	0	0	0
+AxisFont0	MS Shell Dlg 2	9	50	0	0	0
+AxisFont1	MS Shell Dlg 2	9	50	0	0	0
+AxisFont2	MS Shell Dlg 2	9	50	0	0	0
+AxisFont3	MS Shell Dlg 2	9	50	0	0	0
+EnabledTickLabels	1	1	1	1	
+AxesColors	#ff000000	#ff000000	#ff000000	#ff000000
+AxesNumberColors	#ff000000	#ff000000	#ff000000	#ff000000
+AxesBaseline	0	0	0	0	
+CanvasBackground	#ffffffff	255
+curve	Таблица1_1	Таблица1_2	1	0	#ff000000	0	1	9	1	#ff000000	#ff000000	0	#ff000000	0	1	0	64		2	0	0	10	1
+FunctionCurve	0,НелинейноеПриближение1,x,0,9	100			0	1	#ffff0000	0	1	0	0	#ff000000	#ffa0a0a4	0	#ff000000	0	1	16	64		2	0	-934991568	571	1
+<formula>
+a=1.95248485069331
+b=0.393818166965242
+
+a*x + b
+</formula>
+FunctionCurve	0,НелинейноеПриближение2,x,0,9	100			0	1	#ffff0000	0	1	0	0	#ff000000	#ffa0a0a4	0	#ff000000	0	1	16	64		2	0	-934990992	571	1
+<formula>
+a=1.95248484900723
+b=0.393818178948555
+
+a*x + b
+</formula>
+FunctionCurve	0,НелинейноеПриближение3,x,0,9	100			0	1	#ffff0000	0	1	0	0	#ff000000	#ffa0a0a4	0	#ff000000	0	1	16	64		2	0	-934984992	571	1
+<formula>
+a=1.95248484940425
+b=0.393818172992568
+
+a*x + b
+</formula>
+scale	0	0	20	0	8	5	0	0
+scale	1	0	20	0	8	5	0	0
+scale	2	-2	10	0	8	5	0	0
+scale	3	-2	10	0	8	5	0	0
+LabelsFormat	0	4	0	4	0	4	0	4	
+AxisType	0	0	0	0	
+MajorTicks	1	1	1	1	
+MinorTicks	1	1	1	1	
+TicksLength	5	9
+DrawAxesBackbone	1
+AxesLineWidth	1
+LabelsRotation	0	0
+<legend>	-1.73451327433628	19.3975903614458	MS Shell Dlg 2	9	50	0	0	0	#ff000000	1	0	#00ffffff	0	\c{1}Таблица1_2	\c{2}НелинейноеПриближение1	\c{3}НелинейноеПриближение2	\c{4}НелинейноеПриближение3	</legend>
+</graph>
+</multiLayer>
+<log>
+[вторник, 23 декабря 2025 г. 02:28:45 RTZ 2 (зима)	График: ''График1'']
+Нелинейный приближение по набору данных: Таблица1_2, используя функцию: a*x + b
+Ошибки погрешности Y: Неизвестный
+Масштабированный Левенберг-Макуардт алгоритм с допустимым отклонением = 0,0001
+От значения по x = 0 до значения по x = 9
+a  = 1,95248485069331 +/- 0,0329034530191545
+b  = 0,393818166965242 +/- 0,175656370713059
+--------------------------------------------------------------------------------------
+Chi^2 = 0,714540606060605
+R^2 = 0,999382923429458
+---------------------------------------------------------------------------------------
+Итераций = 1
+Состояние = success
+---------------------------------------------------------------------------------------
+[вторник, 23 декабря 2025 г. 02:28:52 RTZ 2 (зима)	График: ''График1'']
+Нелинейный приближение по набору данных: Таблица1_2, используя функцию: a*x + b
+Ошибки погрешности Y: Неизвестный
+Масштабированный Левенберг-Макуардт алгоритм с допустимым отклонением = 0,0001
+От значения по x = 0 до значения по x = 9
+a  = 1,95248484900723 +/- 0,0329034505690504
+b  = 0,393818178948555 +/- 0,175656357012675
+--------------------------------------------------------------------------------------
+Chi^2 = 0,714540606060604
+R^2 = 0,999382923429458
+---------------------------------------------------------------------------------------
+Итераций = 0
+Состояние = success
+---------------------------------------------------------------------------------------
+[вторник, 23 декабря 2025 г. 02:28:52 RTZ 2 (зима)	График: ''График1'']
+Нелинейный приближение по набору данных: Таблица1_2, используя функцию: a*x + b
+Ошибки погрешности Y: Неизвестный
+Масштабированный Левенберг-Макуардт алгоритм с допустимым отклонением = 0,0001
+От значения по x = 0 до значения по x = 9
+a  = 1,95248484940425 +/- 0,0329034546131989
+b  = 0,393818172992568 +/- 0,175656379222928
+--------------------------------------------------------------------------------------
+Chi^2 = 0,714540606060606
+R^2 = 0,999382923429458
+---------------------------------------------------------------------------------------
+Итераций = 0
+Состояние = success
+---------------------------------------------------------------------------------------
+</log>
